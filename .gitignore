@@ -1,0 +1,23 @@
+# Generated output
+build/
+/**/build-*/
+**/bin/
+**/obj/
+**/publish*/
+artifacts/
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.hex
+*.bin
+*.srec
+*.map
+*.log
+
+# IDE and local machine files
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store

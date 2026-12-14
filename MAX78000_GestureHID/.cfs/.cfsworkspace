@@ -1,0 +1,12 @@
+{
+  "Soc": "MAX78000",
+  "Package": "CTBGA",
+  "WorkspacePluginId": "com.analog.multicore.msdk.helloworld",
+  "WorkspacePluginVersion": "1.2.0",
+  "WorkspaceName": "MAX78000_GestureHID",
+  "Location": "C:/analog/cfs/2.3.0",
+  "Board": "FTHR",
+  "Projects": [],
+  "DataModelVersion": "1.3.893",
+  "DataModelSchemaVersion": "1.5.0"
+}

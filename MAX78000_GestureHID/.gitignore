@@ -1,0 +1,15 @@
+m4/build/
+riscv/build/
+tests/build/
+__pycache__/
+validation/original-max78000.bin
+validation/position-firmware.bin
+validation/motion-firmware.bin
+validation/exit-swipe-firmware.bin
+validation/straight-swipe-firmware.bin
+validation/horizontal-arc-firmware.bin
+validation/single-threshold-firmware.bin
+validation/fixed-integration-firmware.bin
+validation/pre-reverse-firmware.bin
+validation/pre-options-firmware.bin
+validation/pre-voice-gesture-firmware.bin
